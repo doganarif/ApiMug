@@ -1,3 +1,5 @@
+![ApiMug — An OpenAPI client for the terminal](.github/cover.png)
+
 # ApiMug
 
 A terminal-based API client for OpenAPI/Swagger specifications with an interactive TUI interface.
